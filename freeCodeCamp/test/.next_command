@@ -89,3 +89,6 @@ ls --color=auto
 ls --color=auto --help
 ls --color=auto -a
 cd .
+touch website.jpg
+rm website.jpg
+touch background.jpg
