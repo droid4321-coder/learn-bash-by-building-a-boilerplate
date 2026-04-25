@@ -92,3 +92,4 @@ cd .
 touch website.jpg
 rm website.jpg
 touch background.jpg
+touch header.png
