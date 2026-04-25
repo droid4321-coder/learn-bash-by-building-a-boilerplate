@@ -58,3 +58,5 @@ ls --color=auto -la
 clear
 ls --color=auto -l
 cd has
+clear
+ls --color=auto -l
