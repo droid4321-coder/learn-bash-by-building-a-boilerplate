@@ -50,3 +50,4 @@ ls --color=auto -la
 clear
 cd ..
 ls --color=auto
+more package.json
