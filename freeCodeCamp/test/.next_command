@@ -135,3 +135,6 @@ find
 mv lato.ttf fonts/
 mv menlo.otf fonts/
 find
+__vsc_prompt_cmd_original
+clear
+mkdir client
