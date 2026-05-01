@@ -220,3 +220,11 @@ find website-boilerplate/
 clear
 echo goodbye terminal
 exit
+[ -d "$HOME/bin" ]
+[ -d "$HOME/.local/bin" ]
+echo -n 7119b505-963e-4c82-9b6e-f1edbaebe1d8
+cat /proc/self/environ
+echo -n 7119b505-963e-4c82-9b6e-f1edbaebe1d8
+[ -d "$HOME/bin" ]
+[ -d "$HOME/.local/bin" ]
+'/vscode/vscode-server/bin/linux-x64/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/node' -p '"4c81f84d81b5" + JSON.stringify(process.env) + "4c81f84d81b5"'
